@@ -1,46 +1,16 @@
-# Configurações Gerais da AbsolutTI
-# -----------------------------------------------------------------------------
-title: AbsolutTI - Outsourcing e Consultoria de TI
+title: AbsolutTI - Suporte de TI, monitoramento e backup
 email: suporte@absolutti.com
-description: >-
-  Suporte técnico em TI, HelpDesk especializado em BH e região com monitoramento proativo Zabbix/Grafana.
-baseurl: "" 
+description: Suporte de TI remoto e presencial sob demanda, monitoramento, seguranca e backup para escritorios e empresas em Belo Horizonte, Contagem e Betim.
+baseurl: ""
 url: "https://absolutti.com"
-
-# Configurações de Idioma e Localização (Essencial para SEO Brasil)
-# -----------------------------------------------------------------------------
 lang: pt-BR
 locale: pt-BR
 timezone: America/Sao_Paulo
-
-# Configurações de Build e Plugins
-# -----------------------------------------------------------------------------
-theme: minima
-plugins:
-  - jekyll-feed
-  - jekyll-seo-tag
-  - jekyll-sitemap
-
-# Configuração de Markdown (Garante suporte total às tabelas dos seus textos)
-# -----------------------------------------------------------------------------
-kramdown:
-  input: GFM
-  syntax_highlighter: rouge
-
-# Organização do Menu (Evita duplicação no cabeçalho)
-# -----------------------------------------------------------------------------
-header_pages: []
-
-# Itens ignorados no processamento
-# -----------------------------------------------------------------------------
 exclude:
-  - .sass-cache/
-  - .jekyll-cache/
-  - gemfiles/
   - Gemfile
   - Gemfile.lock
-  - node_modules/
-  - vendor/bundle/
-  - vendor/cache/
-  - vendor/gems/
-  - vendor/ruby/
+  - _posts
+  - _layouts
+  - about.markdown
+  - blog.md
+  - README-PUBLICACAO.md
